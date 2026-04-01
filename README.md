@@ -8,7 +8,6 @@ Este repositorio contiene una implementación técnica de **Visión Artificial**
 Para asegurar la reproducibilidad del script `detector_contornos.py`, se detallan las especificaciones exactas del sistema utilizado:
 
 * **Sistema Operativo:** Windows 11 Home (Versión 25H2) 🪟
-* **Build del SO:** 26200.6584
 * **Lenguaje:** Python 3.14.3 (64-bit) 🐍
 * **IDE:** Visual Studio Code
 * **Librerías:** OpenCV (`opencv-python`), NumPy
